@@ -1,0 +1,161 @@
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background-color: #1e293b;
+  color: white;
+  padding: 20px;
+}
+
+.logo {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  padding: 12px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.sidebar ul li:hover,
+.sidebar ul .active {
+  background-color: #334155;
+}
+
+/* Main section */
+.main-section {
+  flex: 1;
+  background-color: #f1f5f9;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Topbar */
+.topbar {
+  height: 70px;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+.topbar h2 {
+  margin: 0;
+}
+
+.profile-circle {
+  position: absolute;
+  right: 20px;
+  width: 40px;
+  height: 40px;
+  background-color: #4f46e5;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+/* Content */
+.content {
+  padding: 30px;
+}
+
+.welcome-card {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  padding: 30px;
+  border-radius: 12px;
+  color: white;
+  width: 100%;
+}
+/* ============================= */
+/* Events Section */
+/* ============================= */
+
+.events-section {
+  margin-top: 30px;
+}
+
+/* Section Titles */
+.events-section h2 {
+  margin-top: 30px;
+  margin-bottom: 15px;
+  color: #1e293b;
+}
+
+/* Event Card */
+.event-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Event Title */
+.event-card h2 {
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+/* Event Text */
+.event-card p {
+  margin: 4px 0;
+  color: #475569;
+  font-size: 14px;
+}
+
+/* Buttons */
+.event-buttons {
+  margin-top: 12px;
+}
+
+.event-buttons button {
+  margin-right: 10px;
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: none;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* QR Button */
+.event-buttons button:first-child {
+  background-color: #4f46e5;
+  color: white;
+}
+
+.event-buttons button:first-child:hover {
+  background-color: #4338ca;
+}
+
+/* Feedback Button */
+.event-buttons button:last-child {
+  background-color: #e2e8f0;
+  color: #1e293b;
+}
+
+.event-buttons button:last-child:hover {
+  background-color: #cbd5e1;
+}
